@@ -1,40 +1,10 @@
-# API 명세
-
-FE/BE 협업을 위한 API 명세와 공통 규격입니다.
-
-## API 명세서 템플릿
-
-### 개요
-
-`[서비스명]`은 웹 기반 서비스로, 사용자가 브라우저에서 `[핵심 기능]`을 이용할 수 있도록 제공합니다.
-본 API 문서는 `[서비스명]`의 REST API 엔드포인트와 공통 규격을 설명합니다.
-
-### 기본 정보
-
-- Base URL: `https://<base-url>/api/`
-- API Version: `v0.1.0`
-- Content-Type: `application/json`
-- Character Encoding: `UTF-8`
-
-### 인증
-
-- 현재 프로젝트에서는 인증/인가를 구현하지 않습니다.
-- 별도의 `Authorization` 헤더를 사용하지 않습니다.
-
-### CORS
-
-- Allowed Origins: `https://[web-domain]`
-- Allowed Methods: `GET`, `POST`, `PATCH`, `PUT`, `DELETE`
-- Allow Credentials: `false`
-
-### Swagger / OpenAPI
-
-- Swagger UI: `https://api.[domain]/swagger-ui/index.html`
-- OpenAPI Spec: `https://api.[domain]/v3/api-docs`
+# 공통 규격 및 에러코드
 
 ## 공통 응답 규격
 
-모든 API는 다음 공통 응답 형식을 사용합니다.
+모든 API는 다음과 같은 공통 응답 형식을 사용합니다.
+
+### 응답 구조
 
 ```json
 {
@@ -45,6 +15,8 @@ FE/BE 협업을 위한 API 명세와 공통 규격입니다.
   "details": null
 }
 ```
+
+### 필드 설명
 
 | 필드 | 타입 | 설명 | 예시 |
 | --- | --- | --- | --- |
@@ -81,11 +53,15 @@ FE/BE 협업을 위한 API 명세와 공통 규격입니다.
 }
 ```
 
+---
+
 ## 성공 코드
 
 | 코드 | 메시지 | HTTP Status | 설명 |
 | --- | --- | --- | --- |
 | `GLB-S001` | 요청 성공 | 200 | 공통 성공 응답 |
+
+---
 
 ## 에러 코드
 
@@ -103,6 +79,8 @@ FE/BE 협업을 위한 API 명세와 공통 규격입니다.
 | 코드 | 메시지 | HTTP Status | 설명 |
 | --- | --- | --- | --- |
 | `CATEGORY-E001` | 카테고리를 찾을 수 없습니다. | 404 | 카테고리 리소스가 존재하지 않음 |
+
+---
 
 ## HTTP Status Code
 
@@ -131,12 +109,16 @@ FE/BE 협업을 위한 API 명세와 공통 규격입니다.
 | 503 | Service Unavailable | 서비스 일시 중단 |
 | 504 | Gateway Timeout | 게이트웨이 타임아웃 |
 
+---
+
 ## 날짜/시간 형식
 
 | 타입 | 형식 | 예시 |
 | --- | --- | --- |
 | LocalDate | `YYYY-MM-DD` | `2025-01-10` |
 | LocalDateTime | `YYYY-MM-DDTHH:mm:ss` | `2025-01-10T10:30:00` |
+
+---
 
 ## Validation 규칙
 
@@ -170,103 +152,4 @@ FE/BE 협업을 위한 API 명세와 공통 규격입니다.
 | Category | name | max=30, not blank |
 | Category | description | max=200 |
 | Item | name | max=50, not blank |
-
-## API 데이터베이스 템플릿
-
-Notion의 inline API 데이터베이스는 다음 필드를 기준으로 API 명세를 관리합니다.
-
-| 필드 | 타입 | 값 |
-| --- | --- | --- |
-| API 이름 | title | API 이름 |
-| URL | text | API URL |
-| method | select | `POST`, `GET`, `PUT`, `PATCH`, `DELETE` |
-| 탭 | select | `홈` |
-| BE 담당자 | person | BE 담당자 |
-| FE 담당자 | person | FE 담당자 |
-| 서버 구현 현황 | status | `시작 전`, `진행 중`, `완료` |
-| 웹 구현 현황 | select | `시작 전`, `진행 중`, `완료` |
-
-### API 작성 예시
-
-기본 정보:
-
-- API 이름: 예시
-- URL: `/main`
-- Method: `GET`
-- 탭: 홈
-- 서버 구현 현황: 시작 전
-- 웹 구현 현황: 시작 전
-
-API 상세 템플릿:
-
-```text
-한 줄 설명(무엇을 하는 API인지)
-
-기본 정보
-- URL: /<path>
-- Method: GET | POST | PUT | PATCH | DELETE
-- Auth: Required/Optional
-```
-
-Request Header:
-
-| Name | Type | Required | Description | Example |
-| --- | --- | --- | --- | --- |
-| `[Header-Name]` | `[Type]` | Yes/No | `[설명]` | `[예시]` |
-
-Query Params:
-
-| Name | Type | Required | Description | Example |
-| --- | --- | --- | --- | --- |
-| `[param]` | `[Type]` | Yes/No | `[설명]` | `[예시]` |
-
-Request Body:
-
-```json
-{
-  "example": "..."
-}
-```
-
-Response 200 OK:
-
-```json
-{
-  "code": "S200",
-  "message": "성공",
-  "data": {
-    "...": "..."
-  }
-}
-```
-
-Response field:
-
-| 필드 | 타입 | 설명 |
-| --- | --- | --- |
-| `[data.field]` | `[Type]` | `[설명]` |
-
-Error Responses:
-
-| HTTP Status | Error Code | Description |
-| --- | --- | --- |
-| `[400/401/403/404/500]` | `[Code]` | `[설명]` |
-
-사용 예시:
-
-```text
-<Method> /api/<path>
-[Header-Name]: [value]
-```
-
-## 변경 이력
-
-| 버전 | 날짜 | 변경 내용 | 작성자 |
-| --- | --- | --- | --- |
-| v0.1.0 | YYYY-MM-DD | 초기 버전 작성 | `[작성자]` |
-
-## 문의
-
-- FE 담당자:
-- BE 담당자: 김규일
 
