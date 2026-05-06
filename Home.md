@@ -1,1 +1,25 @@
-Welcome to the 38-COLLABORATION-SERVER-29CM wiki!
+# 38 합세 Wiki
+
+이 wiki는 Notion `38 합세` 문서를 레포 기준으로 정리한 협업 문서입니다.
+
+## 문서 목록
+
+- [운영 규칙](운영-규칙)
+- [개발 가이드](개발-가이드)
+- [API 명세](API-명세)
+
+## 원본 Notion 구성
+
+- 운영 규칙
+  - Ground Rule
+- 개발 가이드
+  - 아키텍처 가이드
+  - 코드 스타일 가이드
+  - 코딩 가이드
+  - API 컨벤션
+  - Git 워크플로우
+- API 명세
+  - API 명세서 템플릿
+  - 공통 규격 및 에러코드
+  - API 작성 예시
+
