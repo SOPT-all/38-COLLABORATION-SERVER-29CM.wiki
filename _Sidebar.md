@@ -9,6 +9,9 @@
 ### 아키텍처
 - [아키텍처 가이드](architecture-Architecture)
 
+### 기술 스택
+- [29CM 기술 스택](tech-stack-Tech-Stack)
+
 ### 컨벤션
 - [코드 스타일](conventions-CODE-STYLE)
 - [코딩 가이드](conventions-Coding-Guide)

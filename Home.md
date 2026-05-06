@@ -32,6 +32,19 @@
 
 ---
 
+## 기술 스택
+
+### [29CM 기술 스택](tech-stack-Tech-Stack)
+
+프로젝트에서 사용하는 기술 스택과 도입 예정 인프라입니다.
+
+- Java 21, Spring Boot 3.5.x, Gradle
+- Spring Web, JPA, Validation, Actuator
+- MySQL, AWS, S3
+- SpringDoc OpenAPI, Lombok
+
+---
+
 ## 컨벤션
 
 ### [코드 스타일 가이드](conventions-CODE-STYLE)
