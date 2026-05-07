@@ -19,7 +19,7 @@ src/main/java/org/sopt/
 └── domain/
     └── category/
         ├── controller/
-        │   ├── CategoryController.java
+        │   └── CategoryController.java
         ├── dto/
         │   ├── request/
         │   │   └── CreateCategoryRequest.java
