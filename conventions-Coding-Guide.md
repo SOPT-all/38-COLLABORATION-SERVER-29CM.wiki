@@ -168,6 +168,9 @@ Entity 규칙:
 
 ## 3. Configuration 작성
 
+현재 프로젝트에는 `SwaggerConfig`, `JpaAuditConfig`가 있으며, CORS 설정은 아직 추가하지 않았습니다.
+브라우저 클라이언트 연동에서 CORS가 필요해지면 다음과 같이 별도 설정 클래스를 추가합니다.
+
 ```java
 @Configuration
 public class CorsConfig {
@@ -190,4 +193,3 @@ public class CorsConfig {
 - `@Configuration` 클래스는 `global/config` 패키지에 위치합니다.
 - 각 설정은 목적별로 분리합니다. 예: Swagger, JPA, CORS
 - 현재 프로젝트에서는 인증/인가를 구현하지 않으므로 Security 설정은 필요해질 때 추가합니다.
-

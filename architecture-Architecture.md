@@ -9,10 +9,13 @@
 
 ## 패키지 구조
 
+현재 서버 코드는 `global` 공통 구조를 먼저 갖춘 상태이며, 실제 도메인이 추가되면 아래 예시처럼 `domain/{도메인}` 하위에 역할별 패키지를 둡니다.
+
 ```text
 src/main/java/org/sopt/
 ├── global/
 │   ├── config/
+│   ├── entity/
 │   ├── exception/
 │   ├── response/
 │   └── code/
@@ -167,4 +170,3 @@ public class Category extends BaseTimeEntity {
 - DRY 원칙에 따라 같은 의도가 반복되는 코드는 공통화하되, 성급한 추상화는 피합니다.
 - 단순 CRUD나 짧은 흐름은 현재 구조 안에서 해결합니다.
 - 구조보다 읽기 쉬운 코드와 빠른 협업을 우선합니다.
-

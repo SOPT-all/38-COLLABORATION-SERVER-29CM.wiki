@@ -44,12 +44,12 @@
 ```java
 // 나쁜 예: 와일드카드 import 금지
 import java.util.*;
-import org.sopt.domain.category.domain.model.*;
+import org.sopt.domain.category.domain.*;
 
 // 좋은 예: 명시적 import
 import java.util.List;
 import java.util.ArrayList;
-import org.sopt.domain.category.domain.model.Category;
+import org.sopt.domain.category.domain.Category;
 ```
 
 와일드카드 import는 어떤 클래스를 사용하는지 불명확하고, 네임스페이스 충돌 가능성이 있으므로 사용하지 않습니다.
@@ -160,4 +160,3 @@ int[] numbers;
 String names[];
 int numbers[];
 ```
-

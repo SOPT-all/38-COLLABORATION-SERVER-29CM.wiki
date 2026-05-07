@@ -65,8 +65,9 @@ Notion의 inline API 데이터베이스는 다음 필드를 기준으로 API 명
 
 ```json
 {
-  "code": "S200",
-  "message": "성공",
+  "code": "GLB-S001",
+  "success": true,
+  "message": "요청이 성공했습니다.",
   "data": {
     "...": "..."
   }
@@ -93,4 +94,3 @@ Notion의 inline API 데이터베이스는 다음 필드를 기준으로 API 명
 ### 참고사항
 
 - 정렬, 페이징, 캐싱, 제약사항 등 필요한 내용을 작성합니다.
-

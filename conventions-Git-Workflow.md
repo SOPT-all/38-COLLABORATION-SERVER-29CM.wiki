@@ -49,8 +49,11 @@ develop    개발 단계 코드
 ## 3. Issue 컨벤션
 
 ```text
-[Title] - [Issue Tag: {이슈 타입}]
-[Issue Type]
+[Feature] 작업 제목
+[Bug] 작업 제목
+[Refactor] 작업 제목
+[Chore] 작업 제목
+[Docs] 작업 제목
 ```
 
 ### Issue Type
@@ -58,23 +61,26 @@ develop    개발 단계 코드
 | Issue Type | 의미 |
 | --- | --- |
 | `Feature` | 새로운 기능 개발 |
-| `Enhancement` | 기존 기능 개선, 리팩토링, 성능 개선 |
-| `Task` | Feature/Enhancement의 하위 작업 |
-| `Chore` | 환경 세팅, CI/CD, 의존성 업데이트 등 비기능 작업 |
 | `Bug` | 버그 수정 |
+| `Refactor` | 기능 변경 없는 코드 구조 개선 |
+| `Chore` | 환경 세팅, CI/CD, 의존성 업데이트 등 비기능 작업 |
+| `Docs` | 문서 작성 및 수정 |
+
+이슈 제목 prefix는 GitHub Actions 라벨 자동화와 동일한 값을 사용합니다.
 
 ## 4. PR 컨벤션
 
-PR 제목에는 해당하는 Issue Type을 명시합니다.
+PR 제목에는 해당하는 Issue Type을 명시하는 것을 권장합니다.
 
 ```text
 [Feature] 카테고리 생성 API 구현
-[Enhancement] 카테고리 응답 필드 정리
 [Bug] 카테고리 조회 시 404 응답 누락 수정
+[Refactor] 카테고리 응답 필드 정리
 [Chore] Swagger 의존성 추가
+[Docs] API 명세 업데이트
 ```
 
 - PR은 최소 1명에게 리뷰 요청을 보냅니다.
 - 단기 프로젝트 특성상 리뷰 승인 전 머지를 물리적으로 막지는 않습니다.
+- PR 제목 형식은 워크플로우에서 실패 처리하지 않습니다.
 - 머지 전 작성자는 변경 범위, 테스트 여부, 공유가 필요한 내용을 PR 본문에 남깁니다.
-

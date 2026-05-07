@@ -38,7 +38,7 @@
 
 프로젝트에서 사용하는 기술 스택과 도입 예정 인프라입니다.
 
-- Java 21, Spring Boot 3.5.x, Gradle
+- Java 17, Spring Boot 3.5.x, Gradle
 - Spring Web, JPA, Validation, Actuator
 - MySQL, AWS, S3
 - SpringDoc OpenAPI, Lombok
