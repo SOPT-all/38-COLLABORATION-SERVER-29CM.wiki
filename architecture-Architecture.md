@@ -20,11 +20,11 @@ src/main/java/org/sopt/
     └── category/
         ├── controller/
         │   ├── CategoryController.java
-        │   └── dto/
-        │       ├── request/
-        │       │   └── CreateCategoryRequest.java
-        │       └── response/
-        │           └── CategoryResponse.java
+        ├── dto/
+        │   ├── request/
+        │   │   └── CreateCategoryRequest.java
+        │   └── response/
+        │       └── CategoryResponse.java
         ├── service/
         │   └── CategoryService.java
         ├── repository/
