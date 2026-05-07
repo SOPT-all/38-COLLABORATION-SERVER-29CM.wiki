@@ -2,9 +2,9 @@
 
 ## 언어 및 런타임
 
-### Java 21
+### Java 17
 
-- JDK: Java 21
+- JDK: Java 17
 - 빌드 도구: Gradle Wrapper
 
 #### 선택 이유
