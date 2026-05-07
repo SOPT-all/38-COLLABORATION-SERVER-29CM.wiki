@@ -116,7 +116,7 @@ public record CategoryDetailResponse(
 ### DTO 패키지 구조
 
 ```text
-domain/{도메인}/presentation/dto/
+domain/{도메인}/dto/
 ├── request/
 │   └── {기능}Request.java
 └── response/
