@@ -30,6 +30,10 @@
 - Controller, Service, Repository, Domain 책임
 - 도메인별 code/exception 관리 기준
 
+### [AWS 인프라 아키텍처](infra-AWS-Architecture)
+
+AWS 인프라 구성 다이어그램입니다.
+
 ---
 
 ## 기술 스택

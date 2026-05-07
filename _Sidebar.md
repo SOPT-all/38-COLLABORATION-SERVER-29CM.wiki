@@ -8,6 +8,7 @@
 
 ### 아키텍처
 - [아키텍처 가이드](architecture-Architecture)
+- [AWS 인프라 아키텍처](infra-AWS-Architecture)
 
 ### 기술 스택
 - [29CM 기술 스택](tech-stack-Tech-Stack)
