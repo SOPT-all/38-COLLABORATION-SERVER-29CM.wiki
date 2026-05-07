@@ -17,8 +17,7 @@
   "code": "GLB-S001",
   "success": true,
   "message": "요청 성공",
-  "data": {},
-  "details": null
+  "data": {}
 }
 ```
 
@@ -147,8 +146,7 @@ public class CategoryService {
   "code": "CATEGORY-E001",
   "success": false,
   "message": "카테고리를 찾을 수 없습니다.",
-  "data": null,
-  "details": null
+  "data": null
 }
 ```
 
@@ -159,8 +157,7 @@ Validation 실패:
   "code": "GLB-E001",
   "success": false,
   "message": "잘못된 요청입니다.",
-  "data": null,
-  "details": {
+  "data": {
     "email": "올바른 이메일 형식이 아닙니다",
     "name": "이름은 필수입니다"
   }
@@ -213,4 +210,3 @@ Swagger 문서화 기준:
 | `@Operation` | Controller 메서드 | API 설명 |
 | `@Parameter` | 메서드 파라미터 | 파라미터 설명 |
 | `@Schema` | DTO 클래스/필드 | 스키마 설명 |
-

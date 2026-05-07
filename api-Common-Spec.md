@@ -11,8 +11,7 @@
   "code": "GLB-S001",
   "success": true,
   "message": "요청 성공",
-  "data": {},
-  "details": null
+  "data": {}
 }
 ```
 
@@ -23,8 +22,7 @@
 | `code` | String | 응답 코드 | `GLB-S001`, `CATEGORY-E001` |
 | `success` | Boolean | 요청 성공 여부 | `true`, `false` |
 | `message` | String | 응답 메시지 | `요청 성공`, `잘못된 요청입니다.` |
-| `data` | T 또는 null | 성공 시 응답 데이터, 실패 시 null | `{...}` |
-| `details` | Object 또는 null | 실패 시 부가 상세 정보 | `{"name":"필수 값입니다"}` |
+| `data` | T 또는 null | 성공 시 응답 데이터, 실패 시 필요한 오류 데이터 또는 null | `{...}` |
 
 ### 성공 응답 예시
 
@@ -36,8 +34,7 @@
   "data": {
     "categoryId": 1,
     "name": "공지사항"
-  },
-  "details": null
+  }
 }
 ```
 
@@ -48,8 +45,21 @@
   "code": "CATEGORY-E001",
   "success": false,
   "message": "카테고리를 찾을 수 없습니다.",
-  "data": null,
-  "details": null
+  "data": null
+}
+```
+
+### Validation 실패 응답 예시
+
+```json
+{
+  "code": "GLB-E001",
+  "success": false,
+  "message": "잘못된 요청입니다.",
+  "data": {
+    "email": "올바른 이메일 형식이 아닙니다",
+    "name": "이름은 필수입니다"
+  }
 }
 ```
 
@@ -152,4 +162,3 @@
 | Category | name | max=30, not blank |
 | Category | description | max=200 |
 | Item | name | max=50, not blank |
-
