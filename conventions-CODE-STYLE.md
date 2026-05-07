@@ -29,6 +29,24 @@
 ## 2. 코드 스타일 가이드
 
 초기에는 IDE 포맷팅과 리뷰를 기준으로 코드 스타일을 맞춥니다.
+IDE 자동 포맷은 프로젝트 루트의 `.editorconfig` 기준을 따릅니다.
+
+IntelliJ IDEA 기준:
+
+- Java 파일은 `Option + Command + L`로 포맷팅합니다.
+- import 정리가 필요한 경우 `Optimize Imports`를 함께 실행합니다.
+
+`.editorconfig`로 맞추는 범위:
+
+- Java 들여쓰기 4칸
+- Gradle 들여쓰기 4칸
+- YAML 들여쓰기 2칸
+- LF 줄바꿈
+- 파일 끝 개행
+- trailing whitespace 제거
+- Java 최대 줄 길이 120자
+
+자동 포맷으로 강제되지 않는 규칙은 코드 리뷰에서 확인합니다.
 
 ### 크기 제한
 
